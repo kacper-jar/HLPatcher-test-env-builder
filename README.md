@@ -10,5 +10,5 @@ It was created to eliminate the tedious process of having to manually download a
 
 ## Quick Links
 
-- [HLPatcher's Website](https://hlpatcher.kzl21.ovh/)
+- [HLPatcher's Website](https://hlpatcher.org/)
 - [HLPatcher's GitHub Repository](https://github.com/kacper-jar/HLPatcher)
